@@ -252,3 +252,8 @@ If that’s not possible then you should record the start and end times of items
 This document gives an idea of the kinds of things you could use the API for, but it’s far from exhaustive. It also doesn’t preclude changes to the API that could allow for more insight.
 
 In the future it’s conceivable that each type event, compositor or renderer, could contain more detail about what subtask was involved, whether that’s JavaScript execution, style calculations, layer management, painting, or rasterization. That’s a question for developers and vendors to answer together as we see how the API is used and needs to evolve.
+
+# Read more
+
+* [Latest spec draft](http://w3c.github.io/frame-timing)
+* [Github repo](https://github.com/w3c/frame-timing)
