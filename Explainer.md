@@ -256,5 +256,5 @@ In the future it’s conceivable that each type event, compositor or renderer, c
 # Learn more
 
 * [Latest spec draft](http://w3c.github.io/frame-timing)
-* [Github repo](https://github.com/w3c/frame-timing)
+* [GitHub repo](https://github.com/w3c/frame-timing)
 * [Video episode from HTTP 203 discussing frame timing](https://www.youtube.com/watch?v=4zoC3eaa9z0&feature=youtu.be)
