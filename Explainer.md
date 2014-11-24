@@ -136,7 +136,7 @@ function regroupCompositeEventsByRendererThreadEvents(
 
   var frames = [];
   for (var sourceFrame in framesBySourceFrame)
-    frames.push(framesBySourceFrame[sourceFrameNumber]);
+    frames.push(framesBySourceFrame[sourceFrame]);
   
   return frames;
 }
