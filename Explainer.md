@@ -44,7 +44,7 @@ The Frame Timing API is designed to expose the pieces of data _you need_ to buil
 
 The Frame Timing API lets you get records for when the renderer thread committed its data to the compositor, and when the compositor thread drew the frame. Each renderer thread record also contains the amount of CPU time used. 
 
-In the simplest case you can use it to build your own FPS meter, but it can be used to collect data more widely. With Real User Measurement ('RUM') data from your users you could also run your analysis as to which devices are performing well on your site or app, which are not, and where any bottlenecks might me. With some judicious use of instrumentation you could pinpoint exactly which interactions are problematic and start to work on fixes. You could also A/B fixes to see what improvements it makes, and where. Yay for improving your users’ experiences!
+In the simplest case you can use it to build your own FPS meter, but it can be used to collect data more widely. With Real User Measurement ('RUM') data from your users you could also run your analysis as to which devices are performing well on your site or app, which are not, and where any bottlenecks might be. With some judicious use of instrumentation you could pinpoint exactly which interactions are problematic and start to work on fixes. You could also A/B fixes to see what improvements it makes, and where. Yay for improving your users’ experiences!
 
 You get control over the size of the buffer used to collect records, and an event fires whenever the buffer is full. By default there is a buffer that can accommodate 150 renderer thread commit records (and corresponding compositor draw events), which equates to 2.5 seconds at 60fps.
 
